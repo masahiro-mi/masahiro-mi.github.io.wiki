@@ -10,7 +10,3 @@ Welcome to the masahiro-mi.github.io wiki!
 * [日本語ページのテスト](https://individuality.jp/wiki/日本語ページのテスト)
   * [対話](https://individuality.jp/wiki/用語集_対話)
 <!-- end_index_of_all_pages -->
-
-
-<!-- start_list_of_recent_updated_pages -->
-<!-- end_list_of_recent_updated_pages -->
