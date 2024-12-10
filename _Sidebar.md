@@ -3,12 +3,12 @@
 ***
 # 最近更新されたページ
 <!-- start_list_of_recent_updated_pages -->
-* [[Home]]
-* [[用語集_対話破綻]]
 * [[用語集]]
+* [[用語集_対話破綻]]
 * [[用語集_対話]]
 * [[用語集_Stylometry]]
 * [[日本語ページのテスト]]
 * [[test]]
 * [[index]]
+* [[Home]]
 <!-- end_list_of_recent_updated_pages -->
