@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-test.md
+[[test|test]]
 <!-- end_breadcrumbs -->
 <!--start_autolink-->[test](https://individuality.jp/wiki/test)<!--end_autolink-->
 

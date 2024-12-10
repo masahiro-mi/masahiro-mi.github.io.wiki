@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-index.md
+[[index|index]]
 <!-- end_breadcrumbs -->
 # Wiki
 名前はまだない
