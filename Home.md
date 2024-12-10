@@ -4,7 +4,6 @@ Welcome to the masahiro-mi.github.io wiki!
 
 <!-- start_index_of_all_pages -->
 * [Home](https://individuality.jp/wiki/Home)
-  * [Sidebar](https://individuality.jp/wiki/_Sidebar)
 * [index](https://individuality.jp/wiki/index)
 * [test](https://individuality.jp/wiki/test)
 * [日本語ページのテスト](https://individuality.jp/wiki/日本語ページのテスト)
