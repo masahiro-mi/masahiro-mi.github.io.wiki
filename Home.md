@@ -7,5 +7,6 @@ Welcome to the masahiro-mi.github.io wiki!
 * [index](https://individuality.jp/wiki/index)
 * [test](https://individuality.jp/wiki/test)
 * [日本語ページのテスト](https://individuality.jp/wiki/日本語ページのテスト)
+* [用語集](https://individuality.jp/wiki/用語集)
   * [対話](https://individuality.jp/wiki/用語集_対話)
 <!-- end_index_of_all_pages -->
