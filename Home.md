@@ -10,4 +10,5 @@ github wiki内リンクで直接飛ぶ．
 * [用語集](https://individuality.jp/wiki/用語集)
   * [Stylometry](https://individuality.jp/wiki/用語集_Stylometry)
   * [対話](https://individuality.jp/wiki/用語集_対話)
+  * [対話破綻](https://individuality.jp/wiki/用語集_対話破綻)
 <!-- end_index_of_all_pages -->
