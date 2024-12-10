@@ -1,3 +1,6 @@
+<!-- start_breadcrumbs -->
+index.md
+<!-- end_breadcrumbs -->
 # Wiki
 名前はまだない
 

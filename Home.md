@@ -1,3 +1,6 @@
+<!-- start_breadcrumbs -->
+Home.md
+<!-- end_breadcrumbs -->
 HomeとSidebarは内部向けページ
 github wiki内リンクで直接飛ぶ．
 
