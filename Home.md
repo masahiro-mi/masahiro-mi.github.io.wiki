@@ -4,6 +4,10 @@
 HomeとSidebarは内部向けページ
 github wiki内リンクで直接飛ぶ．
 
+
+# TODO
+- ページ下部にEdit/Viewボタン
+
 # 全ページ一覧
 <!-- start_index_of_all_pages -->
 * [[Home|Home]]
