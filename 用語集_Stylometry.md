@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-[[用語集|用語集]] > [[Stylometry|用語集_Stylometry]]
+▶️ [[用語集|用語集]] ▶️ [[Stylometry|用語集_Stylometry]]
 <!-- end_breadcrumbs -->
 # Stylometry
 ## 定義
