@@ -1,4 +1,4 @@
-test
+<!--start_autolink-->[test](https://individuality.jp/wiki/test)<!--end_autolink-->
 
 
 Here is a simple footnote[^1].
