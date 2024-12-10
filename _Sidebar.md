@@ -3,8 +3,8 @@
 ***
 # 最近更新されたページ
 <!-- start_list_of_recent_updated_pages -->
-* [[Home]]
 * [[用語集_対話]]
+* [[Home]]
 * [[test]]
 * [[日本語ページのテスト]]
 * [[index]]
