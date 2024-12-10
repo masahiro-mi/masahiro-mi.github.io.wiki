@@ -1,7 +1,7 @@
-Welcome to the masahiro-mi.github.io wiki!
+HomeとSidebarは内部向けページ
+github wiki内リンクで直接飛ぶ．
 
-
-
+# 全ページ一覧
 <!-- start_index_of_all_pages -->
 * [Home](https://individuality.jp/wiki/Home)
 * [index](https://individuality.jp/wiki/index)
