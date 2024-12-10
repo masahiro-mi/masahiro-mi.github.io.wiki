@@ -8,5 +8,6 @@ github wiki内リンクで直接飛ぶ．
 * [test](https://individuality.jp/wiki/test)
 * [日本語ページのテスト](https://individuality.jp/wiki/日本語ページのテスト)
 * [用語集](https://individuality.jp/wiki/用語集)
+  * [Stylometry](https://individuality.jp/wiki/用語集_Stylometry)
   * [対話](https://individuality.jp/wiki/用語集_対話)
 <!-- end_index_of_all_pages -->
