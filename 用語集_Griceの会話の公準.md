@@ -1,3 +1,6 @@
+<!-- start_breadcrumbs -->
+▶️ [[用語集|用語集]] ▶️ [[Griceの会話の公準|用語集_Griceの会話の公準]]
+<!-- end_breadcrumbs -->
 # Griceの会話の公準
 
 ## 定義
