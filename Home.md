@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-▶️ [[Home|Home]]
+▶️ [[index|index]] ▶️ [[Home|Home]]
 <!-- end_breadcrumbs -->
 HomeとSidebarは内部向けページ
 github wiki内リンクで直接飛ぶ．
