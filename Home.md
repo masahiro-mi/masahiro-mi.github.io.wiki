@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-▶️ [[index|index]] ▶️ [[Home|Home]]
+▶️ [Index](https://individuality.jp/wiki/index) ▶️ [Home](https://individuality.jp/wiki/Home)
 <!-- end_breadcrumbs -->
 HomeとSidebarは内部向けページ
 github wiki内リンクで直接飛ぶ．

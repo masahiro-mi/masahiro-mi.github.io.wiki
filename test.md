@@ -1,7 +1,7 @@
 <!-- start_breadcrumbs -->
-▶️ [[index|index]] ▶️ [[test|test]]
+▶️ [Index](https://individuality.jp/wiki/index) ▶️ [test](https://individuality.jp/wiki/test)
 <!-- end_breadcrumbs -->
-<!--start_autolink-->[test](https://individuality.jp/wiki/test)<!--end_autolink-->
+[test](https://individuality.jp/wiki/test)<!--add_autolink-->
 
 
 Here is a simple footnote[^1].

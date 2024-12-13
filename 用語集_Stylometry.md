@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-▶️ [[index|index]] ▶️ [[用語集|用語集]] ▶️ [[Stylometry|用語集_Stylometry]]
+▶️ [Index](https://individuality.jp/wiki/index) ▶️ [用語集](https://individuality.jp/wiki/用語集) ▶️ [Stylometry](https://individuality.jp/wiki/用語集_Stylometry)
 <!-- end_breadcrumbs -->
 # Stylometry
 ## 定義

@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-▶️ [[index|index]]
+▶️ [index](https://individuality.jp/wiki/index)
 <!-- end_breadcrumbs -->
 
 
