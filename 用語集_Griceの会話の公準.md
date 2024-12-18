@@ -29,5 +29,5 @@
 ### 様態の公準
 <!-- start_footer -->
 -----
-[:link:](https://individuality.jp/wiki/用語集_Griceの会話の公準/_edit) / [:memo:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/用語集_Griceの会話の公準) / [:pen:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/用語集_Griceの会話の公準/_edit)
+[:link:Site](https://individuality.jp/wiki/用語集_Griceの会話の公準) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/用語集_Griceの会話の公準/_edit)
 <!-- end_footer -->

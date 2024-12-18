@@ -1,8 +1,8 @@
 <!-- start_breadcrumbs -->
 [Index](https://individuality.jp/wiki/index) > [Home](https://individuality.jp/wiki/Home)
 <!-- end_breadcrumbs -->
-- Home と _Sidebar は内部向けページで，github wiki内リンクで直接飛ぶ．
-- index は外部（github pages）向けページ
+- [Home](https://individuality.jp/wiki/Home)<!--add_autolink--> と _Sidebar は内部向けページで，github wiki内リンクで直接飛ぶ．
+- [index](https://individuality.jp/wiki/index)<!--add_autolink--> は外部（github pages）向けページ
 
 
 # TODO
@@ -22,5 +22,5 @@
 <!-- end_index_of_all_pages -->
 <!-- start_footer -->
 -----
-[:link:](https://individuality.jp/wiki/Home/_edit) / [:memo:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/Home) / [:pen:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/Home/_edit)
+[:link:Site](https://individuality.jp/wiki/Home) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/Home/_edit)
 <!-- end_footer -->
