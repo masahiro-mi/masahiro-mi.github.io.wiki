@@ -1,12 +1,12 @@
 <!-- start_breadcrumbs -->
 > [Index](https://individuality.jp/wiki/index) ▶️ [Home](https://individuality.jp/wiki/Home)
 <!-- end_breadcrumbs -->
-HomeとSidebarは内部向けページ
-github wiki内リンクで直接飛ぶ．
+- HomeとSidebarは内部向けページで，github wiki内リンクで直接飛ぶ．
+- Indexは外部（github pages）向けページ
 
 
 # TODO
-- ページ下部にEdit/Viewボタン
+- [x] ページ下部にEdit/Viewボタン
 
 # 全ページ一覧
 <!-- start_index_of_all_pages -->
