@@ -7,5 +7,5 @@
 
 <!-- start_footer -->
 -----
-[:link:Site](https://individuality.jp/wiki/用語集_Stylometry) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/用語集_Stylometry/_edit)
+<center>[:link:Site](https://individuality.jp/wiki/用語集_Stylometry) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/用語集_Stylometry/_edit)</center>
 <!-- end_footer -->

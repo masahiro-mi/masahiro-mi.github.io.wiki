@@ -22,5 +22,5 @@
 <!-- end_index_of_all_pages -->
 <!-- start_footer -->
 -----
-[:link:Site](https://individuality.jp/wiki/Home) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/Home/_edit)
+<center>[:link:Site](https://individuality.jp/wiki/Home) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/Home/_edit)</center>
 <!-- end_footer -->

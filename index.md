@@ -8,5 +8,5 @@
 本Wikiに記載される内容はあくまで情報集約であるため，本Wikiを裏付けとすることはお勧めしません．
 <!-- start_footer -->
 -----
-[:link:Site](https://individuality.jp/wiki/index) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/index/_edit)
+<center>[:link:Site](https://individuality.jp/wiki/index) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/index/_edit)</center>
 <!-- end_footer -->
