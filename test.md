@@ -14,5 +14,5 @@ A footnote can also have multiple lines[^2].
 -----[:pen:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/test/_edit) / [:site:](https://individuality.jp/wiki/test/_edit) / [:wiki:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/test)<!-- end_footer -->
 <!-- start_footer -->
 -----
-<center>[:link:Site](https://individuality.jp/wiki/test) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/test/_edit)</center>
+[:link:Site](https://individuality.jp/wiki/test) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/test/_edit)
 <!-- end_footer -->
