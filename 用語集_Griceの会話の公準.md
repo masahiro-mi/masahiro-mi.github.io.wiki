@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-> [Index](https://individuality.jp/wiki/index) ▶️ [用語集](https://individuality.jp/wiki/用語集) > [Griceの会話の公準](https://individuality.jp/wiki/用語集_Griceの会話の公準)
+[Index](https://individuality.jp/wiki/index) > [用語集](https://individuality.jp/wiki/用語集) > [Griceの会話の公準](https://individuality.jp/wiki/用語集_Griceの会話の公準)
 <!-- end_breadcrumbs -->
 # Griceの会話の公準
 
@@ -28,4 +28,6 @@
 
 ### 様態の公準
 <!-- start_footer -->
------[:pen:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/用語集_Griceの会話の公準/_edit) / [:site:](https://individuality.jp/wiki/用語集_Griceの会話の公準/_edit) / [:wiki:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/用語集_Griceの会話の公準)<!-- end_footer -->
+-----
+[:link:](https://individuality.jp/wiki/用語集_Griceの会話の公準/_edit) / [:memo:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/用語集_Griceの会話の公準) / [:pen:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/用語集_Griceの会話の公準/_edit)
+<!-- end_footer -->

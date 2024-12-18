@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-> [Index](https://individuality.jp/wiki/index) ▶️ [Home](https://individuality.jp/wiki/Home)
+[Index](https://individuality.jp/wiki/index) > [Home](https://individuality.jp/wiki/Home)
 <!-- end_breadcrumbs -->
 - HomeとSidebarは内部向けページで，github wiki内リンクで直接飛ぶ．
 - Indexは外部（github pages）向けページ
@@ -21,4 +21,6 @@
   * [[対話破綻|用語集_対話破綻]]
 <!-- end_index_of_all_pages -->
 <!-- start_footer -->
------[:pen:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/Home/_edit) / [:site:](https://individuality.jp/wiki/Home/_edit) / [:wiki:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/Home)<!-- end_footer -->
+-----
+[:link:](https://individuality.jp/wiki/Home/_edit) / [:memo:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/Home) / [:pen:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/Home/_edit)
+<!-- end_footer -->
