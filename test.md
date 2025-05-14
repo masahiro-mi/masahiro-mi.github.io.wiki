@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-[Index](https://individuality.jp/wiki/index) > [test](https://individuality.jp/wiki/test)
+[Home](https://individuality.jp/wiki/Home) > [test](https://individuality.jp/wiki/test)
 <!-- end_breadcrumbs -->
 [test](https://individuality.jp/wiki/test)<!--add_autolink-->
 

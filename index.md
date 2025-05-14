@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-[index](https://individuality.jp/wiki/index)
+[Home](https://individuality.jp/wiki/Home) > [index](https://individuality.jp/wiki/index)
 <!-- end_breadcrumbs -->
 名前はまだない
 

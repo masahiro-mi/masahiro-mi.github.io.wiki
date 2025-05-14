@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-[Index](https://individuality.jp/wiki/index) > [Home](https://individuality.jp/wiki/Home)
+
 <!-- end_breadcrumbs -->
 - [Home](https://individuality.jp/wiki/Home)<!--add_autolink--> と _Sidebar は内部向けページで，github wiki内リンクで直接飛ぶ．
 - [index](https://individuality.jp/wiki/index)<!--add_autolink--> は外部（github pages）向けページ

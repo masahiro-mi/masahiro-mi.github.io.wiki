@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-[Index](https://individuality.jp/wiki/index) > [用語集](https://individuality.jp/wiki/用語集) > [Griceの会話の公準](https://individuality.jp/wiki/用語集_Griceの会話の公準)
+[Home](https://individuality.jp/wiki/Home) > [用語集](https://individuality.jp/wiki/用語集) > [Griceの会話の公準](https://individuality.jp/wiki/用語集_Griceの会話の公準)
 <!-- end_breadcrumbs -->
 # Griceの会話の公準
 
