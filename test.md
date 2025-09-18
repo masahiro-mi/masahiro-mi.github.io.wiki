@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-[Home](https://individuality.jp/wiki/Home) > [test](https://individuality.jp/wiki/test)
+[Index](https://individuality.jp/wiki/Index) → [test](https://individuality.jp/wiki/test)
 <!-- end_breadcrumbs -->
 [test](https://individuality.jp/wiki/test)<!--add_autolink-->
 
@@ -13,6 +13,4 @@ A footnote can also have multiple lines[^2].
   This is a second line.<!-- start_footer -->
 -----[:pen:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/test/_edit) / [:site:](https://individuality.jp/wiki/test/_edit) / [:wiki:](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/test)<!-- end_footer -->
 <!-- start_footer -->
------
-[:link:Site](https://individuality.jp/wiki/test) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/test/_edit)
 <!-- end_footer -->

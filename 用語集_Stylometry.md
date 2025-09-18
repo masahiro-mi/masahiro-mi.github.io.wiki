@@ -1,11 +1,9 @@
 <!-- start_breadcrumbs -->
-[Home](https://individuality.jp/wiki/Home) > [用語集](https://individuality.jp/wiki/用語集) > [Stylometry](https://individuality.jp/wiki/用語集_Stylometry)
+[Index](https://individuality.jp/wiki/Index) → [用語集](https://individuality.jp/wiki/用語集) → [Stylometry](https://individuality.jp/wiki/用語集_Stylometry)
 <!-- end_breadcrumbs -->
 # Stylometry
 ## 定義
 計量文献学（けいりょうぶんけんがく，英：stylometry）は，文献（書籍）の特徴を数値化し，統計学的手法を用いて分析や比較を行う方法，またはそれに関する学問分野である．
 
 <!-- start_footer -->
------
-[:link:Site](https://individuality.jp/wiki/用語集_Stylometry) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/用語集_Stylometry/_edit)
 <!-- end_footer -->

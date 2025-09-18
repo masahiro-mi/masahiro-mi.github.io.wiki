@@ -1,8 +1,8 @@
 <!-- start_breadcrumbs -->
-
+[Index](https://individuality.jp/wiki/Index) → [Home](https://individuality.jp/wiki/Home)
 <!-- end_breadcrumbs -->
 - [Home](https://individuality.jp/wiki/Home)<!--add_autolink--> と _Sidebar は内部向けページで，github wiki内リンクで直接飛ぶ．
-- [index](https://individuality.jp/wiki/index)<!--add_autolink--> は外部（github pages）向けページ
+- index は外部（github pages）向けページ
 
 
 # TODO
@@ -22,6 +22,4 @@
   * [[次元の呪い|用語集_次元の呪い]]
 <!-- end_index_of_all_pages -->
 <!-- start_footer -->
------
-[:link:Site](https://individuality.jp/wiki/Home) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/Home/_edit)
 <!-- end_footer -->
