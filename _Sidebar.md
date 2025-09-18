@@ -22,5 +22,4 @@
 * [用語集_ターンテイキング](用語集_ターンテイキング)
 * [用語集_ターン](用語集_ターン)
 * [用語集_Stylometry](用語集_Stylometry)
-* [用語集_Griceの会話の公準](用語集_Griceの会話の公準)
 <!-- end_list_of_recent_updated_pages -->
