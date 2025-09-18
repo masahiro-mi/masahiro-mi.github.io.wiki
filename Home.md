@@ -2,7 +2,7 @@
 [Index](https://individuality.jp/wiki/Index) → [Home](https://individuality.jp/wiki/Home)
 <!-- end_breadcrumbs -->
 - [Home](https://individuality.jp/wiki/Home)<!--add_autolink--> と _Sidebar は内部向けページで，github wiki内リンクで直接飛ぶ．
-- index は外部（github pages）向けページ
+- Index は外部（github pages）向けページ
 
 
 # TODO
