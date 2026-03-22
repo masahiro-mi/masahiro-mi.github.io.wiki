@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-[Home](https://individuality.jp/wiki/Home) > [index](https://individuality.jp/wiki/index)
+
 <!-- end_breadcrumbs -->
 # 名前はまだない
 
@@ -10,6 +10,4 @@
 本Wikiに記載される内容はあくまで情報集約であるため，本Wikiを裏付けとすることはお勧めしません．
 また，本Wikiの内容および記載には一部に自動生成およびAIによる生成が含まれる可能性があります．
 <!-- start_footer -->
------
-[:link:Site](https://individuality.jp/wiki/index) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/index/_edit)
 <!-- end_footer -->

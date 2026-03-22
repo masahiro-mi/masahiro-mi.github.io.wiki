@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-[Home](https://individuality.jp/wiki/Home) > [用語集](https://individuality.jp/wiki/用語集) > [Stylometry](https://individuality.jp/wiki/用語集_Stylometry)
+[Index](https://individuality.jp/wiki/Index) → [用語集](https://individuality.jp/wiki/用語集) → [Stylometry](https://individuality.jp/wiki/用語集_Stylometry)
 <!-- end_breadcrumbs -->
 # Stylometry
 
@@ -56,6 +56,4 @@ Stylemetryの結果は，通常，確率的な近似であり，単独で最終�
 [^4]: Wikipedia contributors. (2026, March 12). Stylometry. Wikipedia. https://en.wikipedia.org/wiki/Stylometry
 
 <!-- start_footer -->
------
-[:link:Site](https://individuality.jp/wiki/用語集_Stylometry) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/用語集_Stylometry/_edit)
 <!-- end_footer -->

@@ -1,5 +1,5 @@
 <!-- start_breadcrumbs -->
-[Home](https://individuality.jp/wiki/Home) > [用語集](https://individuality.jp/wiki/用語集) > [Griceの会話の公準](https://individuality.jp/wiki/用語集_Griceの会話の公準)
+[Index](https://individuality.jp/wiki/Index) → [用語集](https://individuality.jp/wiki/用語集) → [Griceの会話の公準](https://individuality.jp/wiki/用語集_Griceの会話の公準)
 <!-- end_breadcrumbs -->
 # Griceの会話の公準
 
@@ -61,6 +61,4 @@ Grice理論は説明力が高い一方で，どの条件でどの含意が選ば
 [^2]: Degen, J. (2015). Investigating the distribution of some (but not all) implicatures using corpora and web-based methods. Semantics and Pragmatics, 8, 1-55. https://doi.org/10.3765/sp.8.11
 [^3]: Eiteljoerge, S. F. V., Pouscoulous, N., & Lieven, E. V. M. (2018). Some pieces are missing: Implicature production in children. Frontiers in Psychology, 9, Article 1928. https://doi.org/10.3389/fpsyg.2018.01928
 <!-- start_footer -->
------
-[:link:Site](https://individuality.jp/wiki/用語集_Griceの会話の公準) / [:pen:Edit](https://github.com/masahiro-mi/masahiro-mi.github.io/wiki/用語集_Griceの会話の公準/_edit)
 <!-- end_footer -->
