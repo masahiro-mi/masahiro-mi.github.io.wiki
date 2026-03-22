@@ -45,15 +45,15 @@ Stylemetryの結果は，通常，確率的な近似であり，単独で最終�
 さらに，GröndahlとAsokan（2019）は，欺瞞や著者秘匿をめぐる研究では，あるデータ集合で有効に見える特徴が別の領域へ一般化しないこと，また意味を保ったまま確実に文体を隠す技法はまだ十分に確立していないことを指摘している[^3]．このため，Stylometryは万能な犯人当ての技術ではなく，条件つきで有効な比較推論として理解するのが妥当である．
 
 ## 参考文献・参照URL
-- Eder, M., Rybicki, J., & Kestemont, M. (2015). Stylometry with R: A package for computational text analysis. The R Journal, 8(1), 107-121. https://doi.org/10.32614/RJ-2016-007
+- Eder, M., Rybicki, J., & Kestemont, M. (2015). [Stylometry](https://individuality.jp/wiki/用語集_Stylometry)<!--add_autolink--> with R: A package for computational text analysis. The R Journal, 8(1), 107-121. https://doi.org/10.32614/RJ-2016-007
 - Gröndahl, T., & Asokan, N. (2019). Text analysis in adversarial settings: Does deception leave a stylistic trace? arXiv. https://doi.org/10.48550/arXiv.1902.08939
 - Laramée, F. D. (2018). Introduction to stylometry with Python. Programming Historian, 7. https://doi.org/10.46430/phen0078
-- Wikipedia contributors. (2026, March 12). Stylometry. Wikipedia. https://en.wikipedia.org/wiki/Stylometry
+- Wikipedia contributors. (2026, March 12). [Stylometry](https://individuality.jp/wiki/用語集_Stylometry)<!--add_autolink-->. Wikipedia. https://en.wikipedia.org/wiki/[Stylometry](https://individuality.jp/wiki/用語集_Stylometry)<!--add_autolink-->
 
-[^1]: Eder, M., Rybicki, J., & Kestemont, M. (2015). Stylometry with R: A package for computational text analysis. The R Journal, 8(1), 107-121. https://doi.org/10.32614/RJ-2016-007
+^1]: Eder, M., Rybicki, J., & Kestemont, M. (2015). [[Stylometry](https://individuality.jp/wiki/用語集_Stylometry)<!--add_autolink--> with R: A package for computational text analysis. The R Journal, 8(1), 107-121. https://doi.org/10.32614/RJ-2016-007
 [^2]: Laramée, F. D. (2018). Introduction to stylometry with Python. Programming Historian, 7. https://doi.org/10.46430/phen0078
 [^3]: Gröndahl, T., & Asokan, N. (2019). Text analysis in adversarial settings: Does deception leave a stylistic trace? arXiv. https://doi.org/10.48550/arXiv.1902.08939
-[^4]: Wikipedia contributors. (2026, March 12). Stylometry. Wikipedia. https://en.wikipedia.org/wiki/Stylometry
+^4]: Wikipedia contributors. (2026, March 12). [[Stylometry](https://individuality.jp/wiki/用語集_Stylometry)<!--add_autolink-->. Wikipedia. https://en.wikipedia.org/wiki/[Stylometry](https://individuality.jp/wiki/用語集_Stylometry)<!--add_autolink-->
 
 <!-- start_footer -->
 <!-- end_footer -->
